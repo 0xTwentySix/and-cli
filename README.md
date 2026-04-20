@@ -31,9 +31,12 @@ Windows: download `and-windows-x64.zip` from the releases page and unzip.
 
 ### Verify
 
+`and` defaults to `https://api.testnet.0x26.xyz` (testnet goes live May 2026).
+Override with `--rpc <url>` or the `AND_RPC_URL` env var for a local node.
+
 ```sh
 and --version
-and chain-info --rpc http://127.0.0.1:18545
+and chain-info
 ```
 
 ## Hello world
